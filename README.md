@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/77DiskScheduling` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDiskScheduling`](https://github.com/YuZhangWang/CppDiskScheduling) |
-| 配套博客 | [磁盘调度算法](https://yuzhang.wang/project-cpp-disk-scheduling/) |
+| 配套博客 | [磁盘调度算法](https://yuzhang.wang/193-cpp-disk-scheduling/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ static int ReadInteger(const std::string& PromptText, int MinimumValue)
 
 ## 相关文章
 
-- 博客文章：[磁盘调度算法](https://yuzhang.wang/project-cpp-disk-scheduling/)
+- 博客文章：[磁盘调度算法](https://yuzhang.wang/193-cpp-disk-scheduling/)
 - GitHub 仓库：[CppDiskScheduling](https://github.com/YuZhangWang/CppDiskScheduling)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
